@@ -2,8 +2,9 @@
 
 My name is Hugo Thim, and I'm a recent Computer Science graduate looking for new opportunities to grow and contribute!
 
-- 🔭 I’m currently working on Wellpal, an AI healthcare chatbot mobile app
-- 🌱 I’m currently learning React native and Firebase
+- 📱 I’m currently working on Repmax, a gym sets tracking mobile app
+   https://apps.apple.com/se/app/repmax-track-gym-sets/id6763502063?l=en-GB 
+- 🌱 I’m currently learning React native and Supabase
 - 😎 I recently built a cloud-based stock updater using AWS Lambda, S3, and Shopify’s GraphQL API.
 
 
